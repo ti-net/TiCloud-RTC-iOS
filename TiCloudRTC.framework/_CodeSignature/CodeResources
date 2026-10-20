@@ -4,10 +4,6 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>.DS_Store</key>
-		<data>
-		mji84dIpTWTbsHDHT7WtuP0/RJ8=
-		</data>
 		<key>Headers/AFNetworkReachabilityManager.h</key>
 		<data>
 		ucw7ZEs9qbD4ZHXh6GrEj2bffRw=
@@ -42,7 +38,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		H8Pj8Gknp0u2cJiwGYctLOH1Nao=
+		DxUxlT8kH7ZvozyfKQX6NT2Add8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
